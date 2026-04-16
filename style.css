@@ -1,0 +1,267 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.top-section {
+    background-color: #1a3b2e;
+    padding: 20px 30px 40px 30px;
+}
+
+.nav-links {
+    text-align: right;
+    margin: 0 0 20px 0;
+    padding: 10px 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ffcc00;
+    font-weight: bold;
+    margin-left: 20px;
+    font-size: 1rem;
+}
+
+.nav-links a:first-child {
+    margin-left: 0;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+    color: #ffdd44;
+}
+
+.main-block {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.main-text {
+    flex: 1;
+    text-align: center;
+}
+
+.main-text h1 {
+    font-family: 'Yeseva One', cursive;
+    font-size: 96px;
+    color: #ffcc00;
+    margin: 0 0 10px 0;
+    line-height: 1.1;
+}
+
+.main-text p {
+    margin: 10px 0;
+    color: #ffffff;
+}
+
+.main-text .description {
+    font-family: 'Yanone Kaffeesatz', sans-serif;
+    font-size: 50px;
+    line-height: 1.2;
+    color: #ffffff;
+}
+
+.buy-button {
+    font-family: 'Yanone Kaffeesatz', sans-serif;
+    font-weight: bold;
+    margin-top: 20px;
+    color: #ffffff;
+    display: inline-block;
+    padding: 16px 48px;
+    border: 2px solid #8b1a1a;
+    border-radius: 50px;
+    background-color: #8b1a1a;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 36px;
+}
+
+.buy-button:hover {
+    background-color: #a52222;
+    border-color: #a52222;
+    color: #ffffff;
+}
+
+.gallery {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    justify-content: flex-end;
+}
+
+.gallery-left {
+    flex-shrink: 0;
+}
+
+.gallery-right {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.gallery-right img {
+    display: block;
+}
+
+.faq-section {
+    background-color: #8b1a1a;
+    padding: 40px 30px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.faq-section h2 {
+    color: #ffffff;
+    font-family: 'Yeseva One', cursive;
+    font-size: 48px;
+    margin-bottom: 40px;
+}
+
+.faq-section p {
+    color: #ffffff;
+    font-family: 'Yanone Kaffeesatz', sans-serif;
+    font-size: 20px;
+    text-align: left;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.faq-section strong {
+    color: #ffcc00;
+    font-family: 'Yanone Kaffeesatz', sans-serif;
+    font-size: 28px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.bottom-section {
+    background-color: #1a3b2e;
+    padding: 20px 30px;
+    color: #ffffff;
+}
+
+.order-form {
+    border: 4px solid #8b1a1a;
+    border-radius: 20px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.order-form h2 {
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 30px;
+    font-family: 'Yanone Kaffeesatz', sans-serif;
+    font-size: 48px;
+    margin-top: 0;
+}
+
+.form-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.form-group {
+    flex: 1;
+    min-width: 200px;
+}
+
+.form-group label {
+    display: block;
+    color: #ffffff;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 8px 0;
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid #ffffff;
+    color: #ffffff;
+    box-sizing: border-box;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus {
+    border-bottom-color: #ffcc00;
+}
+
+.submit-btn {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.submit-btn button {
+    background-color: #ffffff;
+    color: #8b1a1a;
+    font-weight: bold;
+    padding: 14px 50px;
+    border: 2px solid #ffffff;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: all 0.3s ease;
+}
+
+.submit-btn button:hover {
+    background-color: #f0f0f0;
+    border-color: #f0f0f0;
+    color: #8b1a1a;
+}
+
+.bottom-section footer {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.footer-columns {
+    display: flex;
+    justify-content: center;
+    gap: 180px;
+    flex-wrap: wrap;
+    max-width: 1400px;
+    width: 100%;
+}
+
+.footer-column {
+    text-align: left;
+}
+
+.footer-column p {
+    margin: 8px 0;
+    color: #ffffff;
+    line-height: 1.4;
+}
+
+.footer-column p:first-child {
+    margin-top: 0;
+}
+
+.footer-column p:last-child {
+    margin-bottom: 0;
+}
+
+.footer-column strong {
+    font-size: 1.1rem;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.footer-column img {
+    margin-top: 5px;
+    margin-right: 10px;
+}
